@@ -6,9 +6,14 @@
 
 Настройки отображения карты Viking Rise для Windows.
 
-**Текущий выпуск: 1.4.12 beta.** Доступен всем в основном канале обновлений.
-🔧 Хотфикс кнопки настроек, которая могла сместиться в центр после смены аккаунта.
-Кнопка восстанавливает положение под списком маршей. Настройки сохраняются.
+**Текущий выпуск: 1.5.1 beta.** Доступен всем в основном канале обновлений.
+🔧 Восстановлен запуск после обновления игры. Совместимые следующие обновления
+проверяются автоматически, без переустановки March Display.
+🟢 В личных чатах — зелёный пульсирующий кружок онлайна возле аватарки и короткое
+время последнего онлайна внизу справа для оффлайн-собеседника, если оно известно.
+Статусы обновляются при открытии списка, прокрутке и выборе диалога.
+🗺️ Все пять маршей помещаются на экране: столбик подбирает масштаб и пересчитывает
+его при изменении окна. Прежние настройки сохраняются.
 
 В версии 1.4.11 добавлены ХП и состояние атаки прямо в треугольниках. Одна настройка
 действует на противников и NPC, включая нифлунгов. Включите «Треугольники маршей»
@@ -23,6 +28,8 @@ NPC без боя с вами оранжевые. Заливка уменьша�
 - Сокращение декоративных эффектов, чисел урона и следов движения с сохранением меток и указателей атаки.
 - Выбор показа рамок своих и союзных героев.
 - ХП в треугольниках противников и NPC, независимо от показа аватарок.
+- Автоматический масштаб списка, чтобы все пять маршей оставались видны.
+- Онлайн и время последнего онлайна в личных чатах; настройка включена по умолчанию.
 - Отдельный переключатель вражеских и NPC-аватарок со штатными полосами ХП.
 - Облегчённые города: компактные иконки без ников и декоративных плашек.
 - Текстуры карты: «По игре», «Средние», «Низкие»; интерфейс остаётся чётким.
@@ -36,14 +43,15 @@ NPC без боя с вами оранжевые. Заливка уменьша�
 
 Установите приложение, откройте карту и нажмите логотип TeamWits под списком маршей.
 Подключение происходит автоматически. Поддерживаемые версии Steam:
-**1.5.160_201867** и **1.5.170_204133**; официального клиента IGG — **1.5.160_201867**.
-Новый IGG 1.5.170 отдельно не проверен. Если игра запущена от администратора,
+**1.5.160_201867**, **1.5.170_204133** и **1.5.172_204158**; официального клиента
+IGG — **1.5.160_201867**. Свежий IGG отдельно не проверен. Если игра запущена от администратора,
 приложение запрашивает соответствующие права через стандартное подтверждение Windows.
 
 Если после обновления игры значок пропал в прежнем March Display, запустите
 установщик последнего релиза. Настройки сохранятся. Начиная с 1.3.1,
 обычный фоновый экземпляр может получать обновления и до подключения к игре.
-Для изменённой версии игры всё равно нужен совместимый выпуск March Display.
+Начиная с 1.5.1, совместимые обновления игры проверяются автоматически.
+Смена движка или несовместимые изменения всё ещё могут потребовать нового выпуска.
 ПКМ, перетаскивание, уменьшение ХП и взаимная атака проверены на нифлунгах
 в Steam 1.5.170. Живая проверка ХП в PvP и массовом бою пока не выполнена.
 
@@ -63,9 +71,14 @@ Sandboxie после закрытия изолированных экземпл�
 
 Map display settings for Viking Rise on Windows.
 
-**Current release: 1.4.12 beta.** Available to everyone in the main update channel.
-🔧 Hotfix for the settings button moving to the centre after switching accounts.
-The button restores its position below the march list. Your settings are preserved.
+**Current release: 1.5.1 beta.** Available to everyone in the main update channel.
+🔧 Restored startup after the game update. Future compatible updates are checked
+automatically, without reinstalling March Display.
+🟢 Personal chats show a gently pulsing green dot beside online players’ avatars
+and a short last-seen label at the bottom right for offline players, when known.
+Status refreshes when you open the list, scroll or select a conversation.
+🗺️ All five marches fit on screen: the column scales and recalculates when you
+resize the window. Your existing settings are preserved.
 
 Version 1.4.11 added HP and attack status inside march triangles. One setting covers
 enemies and NPCs, including Niflungs. Enable “March triangles” and “HP in triangles”;
@@ -80,6 +93,8 @@ facets, while the full silhouette stays visible. Unknown HP keeps the normal ico
 - Reduce decorative effects, damage numbers and movement trails while keeping map markers and attack indicators.
 - Choose whether to keep your own and allied hero frames.
 - HP inside enemy and NPC triangles, independently of portrait visibility.
+- Automatic list scaling to keep all five marches visible.
+- Online and last-seen status in personal chats; enabled by default.
 - A separate toggle for enemy and NPC portraits with native HP bars.
 - Lightweight cities: compact icons without names or decorative nameplates.
 - Map textures: Game, Medium or Low; the interface stays sharp.
@@ -93,15 +108,16 @@ facets, while the full silhouette stays visible. Unknown HP keeps the normal ico
 
 Install the app, open the map and click the TeamWits logo below the march list.
 The app connects automatically. Supported Steam versions:
-**1.5.160_201867** and **1.5.170_204133**; official IGG client: **1.5.160_201867**.
-IGG 1.5.170 has not been separately tested. If the game runs as administrator,
+**1.5.160_201867**, **1.5.170_204133** and **1.5.172_204158**; official IGG client:
+**1.5.160_201867**. The latest IGG client has not been separately tested. If the game runs as administrator,
 the app requests matching permissions through the standard Windows consent prompt.
 
 If the icon disappeared in an older March Display after a game update, run the
 installer from the latest release. Your settings are preserved. Starting
 with 1.3.1, the normal background instance can receive updates before connecting
-to the game. A changed game version still requires a compatible March Display
-release. Right-click, drag-to-attack, decreasing HP and mutual combat were tested
+to the game. Starting with 1.5.1, compatible game updates are checked automatically.
+Engine changes or incompatible updates may still require a new app release.
+Right-click, drag-to-attack, decreasing HP and mutual combat were tested
 on Niflungs in Steam 1.5.170. Live PvP HP and large battles remain untested.
 
 The new graphics options are off by default. Tested live on a regular map and
