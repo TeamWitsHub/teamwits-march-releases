@@ -6,14 +6,21 @@
 
 Настройки отображения карты Viking Rise для Windows.
 
-**Текущий выпуск: 1.5.1 beta.** Доступен всем в основном канале обновлений.
-🔧 Восстановлен запуск после обновления игры. Совместимые следующие обновления
-проверяются автоматически, без переустановки March Display.
-🟢 В личных чатах — зелёный пульсирующий кружок онлайна возле аватарки и короткое
-время последнего онлайна внизу справа для оффлайн-собеседника, если оно известно.
-Статусы обновляются при открытии списка, прокрутке и выборе диалога.
-🗺️ Все пять маршей помещаются на экране: столбик подбирает масштаб и пересчитывает
-его при изменении окна. Прежние настройки сохраняются.
+**[1.5.3 beta](https://github.com/TeamWitsHub/teamwits-march-releases/releases/tag/v1.5.3)** доступна через TeamWits → «Обновления». Настройки сохранятся.
+
+🟢 В личных чатах снова видны онлайн и время последнего выхода, если оно известно.
+Статус обновляется при открытии списка, появлении новых карточек и выборе диалога.
+
+🏰 Включите «Облегчить вид городов». Цветное поле отмечает область выбора города
+при разных масштабах. Прозрачные края значка больше не расширяют эту область.
+
+🌲 В строке «Текстуры карты» после «Низкие» появился «Минимум». Он снижает
+детализацию местности и скрывает отдельные декоративные деревья, кусты, траву
+и цветы. «Упростить окружение» включается автоматически. При переходе на другой
+уровень вернётся ваш прежний выбор. Ресурсы, цели, марши и метки сохраняются.
+
+🎄 Новогодняя шапка на значке TeamWits и поздравление на языке игры
+исчезнут автоматически 10 января 2027 года в 00:00 UTC.
 
 В версии 1.4.11 добавлены ХП и состояние атаки прямо в треугольниках. Одна настройка
 действует на противников и NPC, включая нифлунгов. Включите «Треугольники маршей»
@@ -31,9 +38,9 @@ NPC без боя с вами оранжевые. Заливка уменьша�
 - Автоматический масштаб списка, чтобы все пять маршей оставались видны.
 - Онлайн и время последнего онлайна в личных чатах; настройка включена по умолчанию.
 - Отдельный переключатель вражеских и NPC-аватарок со штатными полосами ХП.
-- Облегчённые города: компактные иконки без ников и декоративных плашек.
-- Текстуры карты: «По игре», «Средние», «Низкие»; интерфейс остаётся чётким.
-- Отдельное сокращение декоративных частиц и анимаций окружения.
+- Компактные иконки городов с подсветкой области выбора.
+- Четыре уровня текстур карты от «По игре» до «Минимум». Интерфейс остаётся чётким.
+- Упрощение окружения скрывает декоративных животных, погоду и дым.
 - Круглая кнопка TeamWits под списком маршей и сохранение настроек.
 - Автоматические обновления обычного экземпляра через меню, без перезапуска игры.
 - Все 16 языков игры, включая сообщения обновления и подтверждение удаления.
@@ -43,7 +50,7 @@ NPC без боя с вами оранжевые. Заливка уменьша�
 
 Установите приложение, откройте карту и нажмите логотип TeamWits под списком маршей.
 Подключение происходит автоматически. Поддерживаемые версии Steam:
-**1.5.160_201867**, **1.5.170_204133** и **1.5.172_204158**; официального клиента
+**1.5.160_201867**, **1.5.170_204133**, **1.5.172_204158** и **1.5.180_206555**. Для официального клиента
 IGG — **1.5.160_201867**. Свежий IGG отдельно не проверен. Если игра запущена от администратора,
 приложение запрашивает соответствующие права через стандартное подтверждение Windows.
 
@@ -55,8 +62,8 @@ IGG — **1.5.160_201867**. Свежий IGG отдельно не провер�
 ПКМ, перетаскивание, уменьшение ХП и взаимная атака проверены на нифлунгах
 в Steam 1.5.170. Живая проверка ХП в PvP и массовом бою пока не выполнена.
 
-Новые графические настройки по умолчанию выключены. Вживую проверены обычная
-карта и КвК 8; другие семейства карт проверены по каталогам ресурсов и тестам.
+При первой установке используются текстуры игры. «Минимум» проверен в игре
+на карте королевства. Карты КвК 1–10, повторы и события сверены по каталогам ресурсов.
 Прирост FPS новыми режимами отдельно не измерен и зависит от сцены и компьютера.
 После смены карты применение настроек может занять несколько секунд.
 
@@ -71,14 +78,21 @@ Sandboxie после закрытия изолированных экземпл�
 
 Map display settings for Viking Rise on Windows.
 
-**Current release: 1.5.1 beta.** Available to everyone in the main update channel.
-🔧 Restored startup after the game update. Future compatible updates are checked
-automatically, without reinstalling March Display.
-🟢 Personal chats show a gently pulsing green dot beside online players’ avatars
-and a short last-seen label at the bottom right for offline players, when known.
-Status refreshes when you open the list, scroll or select a conversation.
-🗺️ All five marches fit on screen: the column scales and recalculates when you
-resize the window. Your existing settings are preserved.
+**[1.5.3 beta](https://github.com/TeamWitsHub/teamwits-march-releases/releases/tag/v1.5.3)** is available through TeamWits → Updates. Your settings carry over.
+
+🟢 Online status and last-seen times are back in private chats when available.
+Status refreshes when you open the list, scroll new chats into view or select a conversation.
+
+🏰 Turn on “Simplify cities” to see the selection area as you zoom.
+Transparent padding around each icon no longer makes the city easier to click by accident.
+
+🌲 Under “Map textures”, click once past Low to select Minimum. It reduces
+terrain detail and hides separate decorative trees, shrubs, grass and flowers.
+“Simplify surroundings” turns on automatically. Switch to another texture level
+to restore your previous choice. Resources, targets, marches and markers stay visible.
+
+🎄 The festive TeamWits hat and greeting in your game language disappear
+automatically on January 10, 2027 at 00:00 UTC.
 
 Version 1.4.11 added HP and attack status inside march triangles. One setting covers
 enemies and NPCs, including Niflungs. Enable “March triangles” and “HP in triangles”;
@@ -96,9 +110,9 @@ facets, while the full silhouette stays visible. Unknown HP keeps the normal ico
 - Automatic list scaling to keep all five marches visible.
 - Online and last-seen status in personal chats; enabled by default.
 - A separate toggle for enemy and NPC portraits with native HP bars.
-- Lightweight cities: compact icons without names or decorative nameplates.
-- Map textures: Game, Medium or Low; the interface stays sharp.
-- Separate controls to reduce decorative particles and scenery animations.
+- Compact city icons with a tinted selection area.
+- Four levels of map textures from Game to Minimum, with a sharp interface.
+- Simplified surroundings hide decorative wildlife, weather effects and smoke.
 - A round TeamWits button below the march list, with saved preferences.
 - Automatic updates for the normal instance from the in-game menu, without restarting the game.
 - All 16 game languages, including update messages and uninstall confirmation.
@@ -108,7 +122,7 @@ facets, while the full silhouette stays visible. Unknown HP keeps the normal ico
 
 Install the app, open the map and click the TeamWits logo below the march list.
 The app connects automatically. Supported Steam versions:
-**1.5.160_201867**, **1.5.170_204133** and **1.5.172_204158**; official IGG client:
+**1.5.160_201867**, **1.5.170_204133**, **1.5.172_204158** and **1.5.180_206555**. The official IGG version tested was
 **1.5.160_201867**. The latest IGG client has not been separately tested. If the game runs as administrator,
 the app requests matching permissions through the standard Windows consent prompt.
 
@@ -120,8 +134,8 @@ Engine changes or incompatible updates may still require a new app release.
 Right-click, drag-to-attack, decreasing HP and mutual combat were tested
 on Niflungs in Steam 1.5.170. Live PvP HP and large battles remain untested.
 
-The new graphics options are off by default. Tested live on a regular map and
-KvK 8; other map families were checked through resource catalogues and tests.
+New installations use the game's own texture settings. Minimum was tested live
+on the kingdom map. KvK 1–10, repeat and event maps were checked against resource catalogues.
 Additional FPS gains from these modes have not been measured and depend on
 the scene and PC. Allow a few seconds for settings to apply after changing maps.
 
