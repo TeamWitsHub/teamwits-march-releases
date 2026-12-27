@@ -6,18 +6,18 @@
 
 Настройки отображения карты Viking Rise для Windows.
 
-**[1.5.3 beta](https://github.com/TeamWitsHub/teamwits-march-releases/releases/tag/v1.5.3)** доступна через TeamWits → «Обновления». Настройки сохранятся.
+**[1.5.4 beta](https://github.com/TeamWitsHub/teamwits-march-releases/releases/tag/v1.5.4)** доступна через TeamWits → «Обновления». Настройки сохранятся.
 
-🟢 В личных чатах снова видны онлайн и время последнего выхода, если оно известно.
-Статус обновляется при открытии списка, появлении новых карточек и выборе диалога.
+🪟 Кнопка TeamWits теперь появляется под списком маршей и в Steam, и в официальном
+клиенте IGG, даже если вы открыли второе окно позже.
 
-🏰 Включите «Облегчить вид городов». Цветное поле отмечает область выбора города
-при разных масштабах. Прозрачные края значка больше не расширяют эту область.
+🎮 В меню TeamWits выберите «FPS в фоне» и задайте 30, 15, 10 или 5 FPS.
+Когда вы переключаетесь между играми, лимит действует на фоновое окно.
+Выберите «По игре», чтобы отключить его. В обычных окнах настройки общие.
+В Sandboxie выбирайте лимит в каждой песочнице отдельно.
 
-🌲 В строке «Текстуры карты» после «Низкие» появился «Минимум». Он снижает
-детализацию местности и скрывает отдельные декоративные деревья, кусты, траву
-и цветы. «Упростить окружение» включается автоматически. При переходе на другой
-уровень вернётся ваш прежний выбор. Ресурсы, цели, марши и метки сохраняются.
+В нашем лучшем замере частота кадров в основном окне Steam выросла
+на **17,5%** с 87,2 до 102,5 FPS при лимите 15 FPS для второго окна IGG.
 
 🎄 Новогодняя шапка на значке TeamWits и поздравление на языке игры
 исчезнут автоматически 10 января 2027 года в 00:00 UTC.
@@ -39,7 +39,6 @@ NPC без боя с вами оранжевые. Заливка уменьша�
 - Онлайн и время последнего онлайна в личных чатах; настройка включена по умолчанию.
 - Отдельный переключатель вражеских и NPC-аватарок со штатными полосами ХП.
 - Компактные иконки городов с подсветкой области выбора.
-- Четыре уровня текстур карты от «По игре» до «Минимум». Интерфейс остаётся чётким.
 - Упрощение окружения скрывает декоративных животных, погоду и дым.
 - Круглая кнопка TeamWits под списком маршей и сохранение настроек.
 - Автоматические обновления обычного экземпляра через меню, без перезапуска игры.
@@ -51,7 +50,7 @@ NPC без боя с вами оранжевые. Заливка уменьша�
 Установите приложение, откройте карту и нажмите логотип TeamWits под списком маршей.
 Подключение происходит автоматически. Поддерживаемые версии Steam:
 **1.5.160_201867**, **1.5.170_204133**, **1.5.172_204158** и **1.5.180_206555**. Для официального клиента
-IGG — **1.5.160_201867**. Свежий IGG отдельно не проверен. Если игра запущена от администратора,
+IGG — **1.5.160_201867** и **1.5.180_206555**. Если игра запущена от администратора,
 приложение запрашивает соответствующие права через стандартное подтверждение Windows.
 
 Если после обновления игры значок пропал в прежнем March Display, запустите
@@ -61,11 +60,6 @@ IGG — **1.5.160_201867**. Свежий IGG отдельно не провер�
 Смена движка или несовместимые изменения всё ещё могут потребовать нового выпуска.
 ПКМ, перетаскивание, уменьшение ХП и взаимная атака проверены на нифлунгах
 в Steam 1.5.170. Живая проверка ХП в PvP и массовом бою пока не выполнена.
-
-При первой установке используются текстуры игры. «Минимум» проверен в игре
-на карте королевства. Карты КвК 1–10, повторы и события сверены по каталогам ресурсов.
-Прирост FPS новыми режимами отдельно не измерен и зависит от сцены и компьютера.
-После смены карты применение настроек может занять несколько секунд.
 
 Для Sandboxie запустите установщик вне песочницы и отметьте нужные существующие
 песочницы. Перед установкой завершите программы в них. Затем запускайте по одному
@@ -78,18 +72,18 @@ Sandboxie после закрытия изолированных экземпл�
 
 Map display settings for Viking Rise on Windows.
 
-**[1.5.3 beta](https://github.com/TeamWitsHub/teamwits-march-releases/releases/tag/v1.5.3)** is available through TeamWits → Updates. Your settings carry over.
+**[1.5.4 beta](https://github.com/TeamWitsHub/teamwits-march-releases/releases/tag/v1.5.4)** is available through TeamWits → Updates. Your settings carry over.
 
-🟢 Online status and last-seen times are back in private chats when available.
-Status refreshes when you open the list, scroll new chats into view or select a conversation.
+🪟 The TeamWits button now appears below the march list in both Steam and the
+official IGG client, even if you open the second window later.
 
-🏰 Turn on “Simplify cities” to see the selection area as you zoom.
-Transparent padding around each icon no longer makes the city easier to click by accident.
+🎮 Select TeamWits → Background FPS and choose 30, 15, 10 or 5 FPS.
+As you switch games, the limit applies to the background window. Select Game
+to turn it off. Regular windows share settings. In Sandboxie, set the limit
+in each sandbox separately.
 
-🌲 Under “Map textures”, click once past Low to select Minimum. It reduces
-terrain detail and hides separate decorative trees, shrubs, grass and flowers.
-“Simplify surroundings” turns on automatically. Switch to another texture level
-to restore your previous choice. Resources, targets, marches and markers stay visible.
+In our best test run, the main Steam window gained **17.5%** in frame rate,
+from 87.2 to 102.5 FPS, with the IGG window capped at 15 FPS in the background.
 
 🎄 The festive TeamWits hat and greeting in your game language disappear
 automatically on January 10, 2027 at 00:00 UTC.
@@ -111,7 +105,6 @@ facets, while the full silhouette stays visible. Unknown HP keeps the normal ico
 - Online and last-seen status in personal chats; enabled by default.
 - A separate toggle for enemy and NPC portraits with native HP bars.
 - Compact city icons with a tinted selection area.
-- Four levels of map textures from Game to Minimum, with a sharp interface.
 - Simplified surroundings hide decorative wildlife, weather effects and smoke.
 - A round TeamWits button below the march list, with saved preferences.
 - Automatic updates for the normal instance from the in-game menu, without restarting the game.
@@ -122,8 +115,8 @@ facets, while the full silhouette stays visible. Unknown HP keeps the normal ico
 
 Install the app, open the map and click the TeamWits logo below the march list.
 The app connects automatically. Supported Steam versions:
-**1.5.160_201867**, **1.5.170_204133**, **1.5.172_204158** and **1.5.180_206555**. The official IGG version tested was
-**1.5.160_201867**. The latest IGG client has not been separately tested. If the game runs as administrator,
+**1.5.160_201867**, **1.5.170_204133**, **1.5.172_204158** and **1.5.180_206555**. Tested official IGG versions include
+**1.5.160_201867** and **1.5.180_206555**. If the game runs as administrator,
 the app requests matching permissions through the standard Windows consent prompt.
 
 If the icon disappeared in an older March Display after a game update, run the
@@ -133,11 +126,6 @@ to the game. Starting with 1.5.1, compatible game updates are checked automatica
 Engine changes or incompatible updates may still require a new app release.
 Right-click, drag-to-attack, decreasing HP and mutual combat were tested
 on Niflungs in Steam 1.5.170. Live PvP HP and large battles remain untested.
-
-New installations use the game's own texture settings. Minimum was tested live
-on the kingdom map. KvK 1–10, repeat and event maps were checked against resource catalogues.
-Additional FPS gains from these modes have not been measured and depend on
-the scene and PC. Allow a few seconds for settings to apply after changing maps.
 
 For Sandboxie, run the installer outside the sandbox and select the existing
 sandboxes you want. Close applications in them before installing. Then start one
