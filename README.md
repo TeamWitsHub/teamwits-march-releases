@@ -6,9 +6,9 @@
 
 Настройки отображения карты Viking Rise для Windows.
 
-**1.6.0 · Стабильная версия**. Если у вас первая сборка 1.6.0, скачайте
-установщик ещё раз и выберите прежнюю папку. Настройки сохранятся.
-Более ранние версии при обычной установке обновятся автоматически.
+**1.7.0 · Стабильная версия**. При обычной установке обе сборки 1.6.0
+и более ранние версии с автообновлением получат 1.7.0 при следующей проверке.
+Чтобы проверить сейчас, откройте TeamWits → «Обновления». Настройки сохранятся.
 Для режима «Только Sandboxie» запустите установщик
 вне песочницы, предварительно закрыв приложения в песочницах.
 
@@ -30,9 +30,6 @@
 Например, 15 FPS в фоне и 5 FPS при сворачивании. В активном окне игра вернёт
 свои настройки. Чтобы снять оба лимита, выберите «По игре» и «Как в фоне».
 В Sandboxie настройте каждую песочницу отдельно.
-
-В нашем лучшем замере на версии 1.5.4 частота кадров в основном окне Steam выросла
-на **17,5%** с 87,2 до 102,5 FPS при лимите 15 FPS для второго окна IGG.
 
 🎄 Новогодняя шапка на значке TeamWits и поздравление на языке игры
 исчезнут автоматически 10 января 2027 года в 00:00 UTC.
@@ -87,10 +84,10 @@ Sandboxie после закрытия изолированных экземпл�
 
 Map display settings for Viking Rise on Windows.
 
-**1.6.0 · Stable release**. Already on the first 1.6.0 build? Download the installer
-again and use the same folder. Your settings carry over. Standard installations
-on older versions update automatically. In Sandboxie-only
-mode, close the apps in your sandboxes and run the installer outside Sandboxie.
+**1.7.0 · Stable release**. Both builds of 1.6.0 and older versions with automatic
+updates will get 1.7.0 at the next check on standard installations. To check now,
+open TeamWits → Updates. Your settings carry over. In Sandboxie-only mode,
+close the apps in your sandboxes and run the installer outside Sandboxie.
 
 🛡 With triangles enabled, your selected march shows your name and troop count on
 a compact panel with or without the hero portrait. The green highlight on the
@@ -109,9 +106,6 @@ area in yellow. When available, the owner's name and tribe tag appear as plain t
 Returning to a window restores its original frame settings. To remove both
 limits, select Game default and Use background. In Sandboxie, configure
 each sandbox separately.
-
-In our best test run on version 1.5.4, the main Steam window gained **17.5%** in frame rate,
-from 87.2 to 102.5 FPS, with the IGG window capped at 15 FPS in the background.
 
 🎄 The festive TeamWits hat and greeting in your game language disappear
 automatically on January 10, 2027 at 00:00 UTC.
