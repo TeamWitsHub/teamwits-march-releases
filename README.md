@@ -6,10 +6,15 @@
 
 Настройки отображения карты Viking Rise для Windows.
 
-**1.6.0 · Стабильная версия**. При обычной установке March Display обновится
-автоматически при следующей проверке. Чтобы проверить сейчас, откройте
-TeamWits → «Обновления». Для режима «Только Sandboxie» запустите установщик
+**1.6.0 · Стабильная версия**. Если у вас первая сборка 1.6.0, скачайте
+установщик ещё раз и выберите прежнюю папку. Настройки сохранятся.
+Более ранние версии при обычной установке обновятся автоматически.
+Для режима «Только Sandboxie» запустите установщик
 вне песочницы, предварительно закрыв приложения в песочницах.
+
+🛡 В режиме треугольников у выбранного марша появилась компактная плашка с ником
+и численностью. Портрет героя можно оставить или скрыть. Зелёная полоска
+подсветки карточки теперь выровнена по шкале ХП.
 
 ⚔️ Переключайтесь между профилями «Карта» и «Бой». Первый сохранит прежний вид,
 второй сразу включает компактные города, треугольники, ХП и номера маршей.
@@ -82,9 +87,14 @@ Sandboxie после закрытия изолированных экземпл�
 
 Map display settings for Viking Rise on Windows.
 
-**1.6.0 · Stable release**. Standard installations update automatically at
-the next check. To check now, open TeamWits → Updates. In Sandboxie-only
+**1.6.0 · Stable release**. Already on the first 1.6.0 build? Download the installer
+again and use the same folder. Your settings carry over. Standard installations
+on older versions update automatically. In Sandboxie-only
 mode, close the apps in your sandboxes and run the installer outside Sandboxie.
+
+🛡 With triangles enabled, your selected march shows your name and troop count on
+a compact panel with or without the hero portrait. The green highlight on the
+march card now lines up with the HP bar.
 
 ⚔️ Switch between Map and Battle. Map keeps your previous settings. Battle
 starts with compact cities, triangles, HP and march numbers enabled. Both
