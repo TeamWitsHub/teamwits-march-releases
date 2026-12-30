@@ -6,17 +6,27 @@
 
 Настройки отображения карты Viking Rise для Windows.
 
-**[1.5.4 beta](https://github.com/TeamWitsHub/teamwits-march-releases/releases/tag/v1.5.4)** доступна через TeamWits → «Обновления». Настройки сохранятся.
+**1.6.0 · Стабильная версия**. При обычной установке March Display обновится
+автоматически при следующей проверке. Чтобы проверить сейчас, откройте
+TeamWits → «Обновления». Для режима «Только Sandboxie» запустите установщик
+вне песочницы, предварительно закрыв приложения в песочницах.
 
-🪟 Кнопка TeamWits теперь появляется под списком маршей и в Steam, и в официальном
-клиенте IGG, даже если вы открыли второе окно позже.
+⚔️ Переключайтесь между профилями «Карта» и «Бой». Первый сохранит прежний вид,
+второй сразу включает компактные города, треугольники, ХП и номера маршей.
+Изменения запоминаются в выбранном профиле. Steam и IGG хранят их отдельно.
 
-🎮 В меню TeamWits выберите «FPS в фоне» и задайте 30, 15, 10 или 5 FPS.
-Когда вы переключаетесь между играми, лимит действует на фоновое окно.
-Выберите «По игре», чтобы отключить его. В обычных окнах настройки общие.
-В Sandboxie выбирайте лимит в каждой песочнице отдельно.
+🔢 Наведите курсор на карточку F1–F5, чтобы найти свой марш, или на его номер
+на карте, чтобы выделить карточку. Для боевого фокуса удерживайте левый Alt.
+Союзные треугольники станут полупрозрачными. Можно назначить левый Ctrl или Shift.
+В компактном режиме наведите курсор на город. Область выбора станет жёлтой.
+Если имя владельца доступно, под башней появится ник с тегом племени без декоративной плашки.
 
-В нашем лучшем замере частота кадров в основном окне Steam выросла
+🎮 В разделе «Графика и FPS» задайте частоту для фонового и свёрнутого окна.
+Например, 15 FPS в фоне и 5 FPS при сворачивании. В активном окне игра вернёт
+свои настройки. Чтобы снять оба лимита, выберите «По игре» и «Как в фоне».
+В Sandboxie настройте каждую песочницу отдельно.
+
+В нашем лучшем замере на версии 1.5.4 частота кадров в основном окне Steam выросла
 на **17,5%** с 87,2 до 102,5 FPS при лимите 15 FPS для второго окна IGG.
 
 🎄 Новогодняя шапка на значке TeamWits и поздравление на языке игры
@@ -72,17 +82,25 @@ Sandboxie после закрытия изолированных экземпл�
 
 Map display settings for Viking Rise on Windows.
 
-**[1.5.4 beta](https://github.com/TeamWitsHub/teamwits-march-releases/releases/tag/v1.5.4)** is available through TeamWits → Updates. Your settings carry over.
+**1.6.0 · Stable release**. Standard installations update automatically at
+the next check. To check now, open TeamWits → Updates. In Sandboxie-only
+mode, close the apps in your sandboxes and run the installer outside Sandboxie.
 
-🪟 The TeamWits button now appears below the march list in both Steam and the
-official IGG client, even if you open the second window later.
+⚔️ Switch between Map and Battle. Map keeps your previous settings. Battle
+starts with compact cities, triangles, HP and march numbers enabled. Both
+profiles remember your changes. Steam and IGG keep separate settings.
 
-🎮 Select TeamWits → Background FPS and choose 30, 15, 10 or 5 FPS.
-As you switch games, the limit applies to the background window. Select Game
-to turn it off. Regular windows share settings. In Sandboxie, set the limit
-in each sandbox separately.
+🔢 Hover over an F1–F5 card to find your march, or over its number on the map
+to highlight the card. Hold left Alt to dim allied triangles. You can also
+choose left Ctrl or left Shift. Hover over a compact city to highlight its clickable
+area in yellow. When available, the owner's name and tribe tag appear as plain text.
 
-In our best test run, the main Steam window gained **17.5%** in frame rate,
+🎮 Under Graphics & FPS, try 15 FPS in the background and 5 FPS when minimized.
+Returning to a window restores its original frame settings. To remove both
+limits, select Game default and Use background. In Sandboxie, configure
+each sandbox separately.
+
+In our best test run on version 1.5.4, the main Steam window gained **17.5%** in frame rate,
 from 87.2 to 102.5 FPS, with the IGG window capped at 15 FPS in the background.
 
 🎄 The festive TeamWits hat and greeting in your game language disappear
